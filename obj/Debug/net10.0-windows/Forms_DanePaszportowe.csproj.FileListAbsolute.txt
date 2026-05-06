@@ -1,0 +1,17 @@
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\bin\Debug\net10.0-windows\Forms_DanePaszportowe.exe
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\bin\Debug\net10.0-windows\Forms_DanePaszportowe.deps.json
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\bin\Debug\net10.0-windows\Forms_DanePaszportowe.runtimeconfig.json
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\bin\Debug\net10.0-windows\Forms_DanePaszportowe.dll
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\bin\Debug\net10.0-windows\Forms_DanePaszportowe.pdb
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.Form1.resources
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.csproj.GenerateResource.cache
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.AssemblyInfoInputs.cache
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.AssemblyInfo.cs
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.csproj.CoreCompileInputs.cache
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.dll
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\refint\Forms_DanePaszportowe.dll
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.pdb
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.genruntimeconfig.cache
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\ref\Forms_DanePaszportowe.dll
+C:\Users\adamr\Desktop\CsharpProj\Forms_DanePaszportowe\obj\Debug\net10.0-windows\Forms_DanePaszportowe.Properties.Resources.resources
